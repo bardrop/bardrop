@@ -8,8 +8,8 @@ Java · Python · TypeScript · Go — I find bugs in popular open source and fi
 
 <!-- STATS:START -->
 <table>
-<tr><td align="center"><h3>🏅 S++</h3><sub>activity&nbsp;grade</sub></td><td align="center"><h3>1,845</h3><sub>PRs&nbsp;opened</sub></td><td align="center"><h3>1,310</h3><sub>PRs&nbsp;merged</sub></td><td align="center"><h3>2,614</h3><sub>commits</sub></td></tr>
-<tr><td align="center"><h3>6,728</h3><sub>contributions&nbsp;(1&nbsp;yr)</sub></td><td align="center"><h3>444</h3><sub>issues&nbsp;opened</sub></td><td align="center"><h3>781</h3><sub>repos&nbsp;contributed&nbsp;to</sub></td><td align="center"><h3>1,000</h3><sub>OSS&nbsp;PRs&nbsp;merged</sub></td></tr>
+<tr><td align="center"><h3>🏅 S++</h3><sub>activity&nbsp;grade</sub></td><td align="center"><h3>1,862</h3><sub>PRs&nbsp;opened</sub></td><td align="center"><h3>1,316</h3><sub>PRs&nbsp;merged</sub></td><td align="center"><h3>2,620</h3><sub>commits</sub></td></tr>
+<tr><td align="center"><h3>6,770</h3><sub>contributions&nbsp;(1&nbsp;yr)</sub></td><td align="center"><h3>459</h3><sub>issues&nbsp;opened</sub></td><td align="center"><h3>782</h3><sub>repos&nbsp;contributed&nbsp;to</sub></td><td align="center"><h3>1,000</h3><sub>OSS&nbsp;PRs&nbsp;merged</sub></td></tr>
 </table>
 <!-- STATS:END -->
 
